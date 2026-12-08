@@ -1,0 +1,64 @@
+/* House of Knowledge — design tokens
+   Palette drawn from building materials: gypsum plaster, Samarra brick,
+   lapis lazuli, verdigris copper, palm timber, gold leaf. */
+
+:root {
+  /* Ground */
+  --plaster: #f3ecdf;
+  --plaster-2: #e8decb;
+  --plaster-3: #dccfb6;
+
+  /* Ink */
+  --ink: #17201c;
+  --ink-soft: #31403a;
+  --palm: #5e4630;
+
+  /* Pigment */
+  --lapis: #1e3a6b;
+  --lapis-deep: #14284b;
+  --verdigris: #2c6a5c;
+  --brick: #9e4f35;
+  --gold: #a9853f;
+  /* Gold is ornament only. This darker brass is the text-safe version of the
+     same pigment: 5.24:1 on the plaster ground. */
+  --gold-ink: #7c5c22;
+
+  /* Lines */
+  --rule: rgba(23, 32, 28, 0.14);
+  --rule-strong: rgba(23, 32, 28, 0.26);
+  --gold-soft: rgba(169, 133, 63, 0.3);
+  --gold-faint: rgba(169, 133, 63, 0.16);
+
+  /* Type */
+  --serif: "EB Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ar-display: "Reem Kufi", "Amiri", "Noto Naskh Arabic", serif;
+  --ar-body: "Amiri", "Noto Naskh Arabic", "Times New Roman", serif;
+
+  --fs-display: clamp(2.75rem, 6.4vw, 5.25rem);
+  --fs-h2: clamp(1.85rem, 3.4vw, 2.9rem);
+  --fs-h3: clamp(1.25rem, 1.7vw, 1.5rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.8125rem;
+  --fs-micro: 0.6875rem;
+  --tap: 44px;
+
+  /* Rhythm */
+  --gut: clamp(1.25rem, 4vw, 3rem);
+  --sect: clamp(4rem, 9vw, 7.5rem);
+  --maxw: 1200px;
+  --maxw-narrow: 760px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 260ms;
+
+  /* Elevation — kept almost invisible; this is paper, not glass */
+  --lift: 0 1px 0 rgba(23, 32, 28, 0.05), 0 18px 40px -32px rgba(23, 32, 28, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 1ms;
+  }
+}

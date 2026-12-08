@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>House of Knowledge — Dār al-ʿIlm, Madīnat al-ʿIlm</title>
+    <meta
+      name="description"
+      content="A waqf library in the copyists' quarter of Madīnat al-ʿIlm. Ten collections, 242 catalogued works, and a vault of manuscripts cut into the rock beneath the courtyard."
+    />
+    <meta name="theme-color" content="#f3ecdf" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23f3ecdf'/%3E%3Cpath d='M20 4 36 20 20 36 4 20Z' fill='none' stroke='%231e3a6b' stroke-width='2'/%3E%3Crect x='11' y='11' width='18' height='18' fill='none' stroke='%23a9853f' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%231e3a6b'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- the iwan arch, referenced by CSS clip-path -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+      <defs>
+        <clipPath id="iwanArch" clipPathUnits="objectBoundingBox">
+          <path d="M0,1 L0,0.46 C0.02,0.2 0.22,0.03 0.5,0.02 C0.78,0.03 0.98,0.2 1,0.46 L1,1 Z" />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <header class="site-head">
+      <div class="wrap site-head__inner">
+        <a class="brand" href="index.html" aria-label="House of Knowledge, home">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <path d="M20 4 36 20 20 36 4 20Z" fill="none" stroke="#1e3a6b" stroke-width="1.3" />
+            <rect x="11" y="11" width="18" height="18" fill="none" stroke="#a9853f" stroke-width="1.3" />
+            <circle cx="20" cy="20" r="3.6" fill="#1e3a6b" />
+          </svg>
+          <span>
+            <span class="brand__name">House of Knowledge</span>
+            <span class="brand__ar" lang="ar" dir="rtl">دار العلم</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="catalogue.html">Fihrist</a>
+          <a href="translators.html">Translators</a>
+          <a href="about.html">The house</a>
+          <a href="my-shelf.html">My shelf</a>
+          <button class="nav__search" type="button" data-search-open>
+            Search <span class="kbd">⌘K</span>
+          </button>
+        </nav>
+        <button
+          class="nav__toggle"
+          type="button"
+          data-drawer-toggle
+          aria-expanded="false"
+          aria-controls="drawer"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="drawer" id="drawer" data-drawer data-open="false" role="dialog" aria-modal="true" aria-label="Menu">
+      <button class="drawer__close" type="button" data-drawer-close>Close</button>
+      <a href="index.html">Home <span class="ar">الرئيسية</span></a>
+      <a href="catalogue.html">Fihrist <span class="ar">الفهرست</span></a>
+      <a href="translators.html">Translators <span class="ar">المترجمون</span></a>
+      <a href="about.html">The house <span class="ar">الدار</span></a>
+      <a href="my-shelf.html">My shelf <span class="ar">رفّي</span></a>
+      <button class="drawer__search" type="button" data-search-open>Search the fihrist</button>
+    </div>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <div class="iwan">
+            <div class="iwan__art" aria-hidden="true"></div>
+            <div class="iwan__inner">
+              <p class="eyebrow">Madīnat al-ʿIlm · founded 830 CE</p>
+              <h1 class="hero__title">House of<br />Knowledge</h1>
+              <p class="hero__ar" lang="ar" dir="rtl">دار العلم</p>
+              <p class="hero__standfirst">
+                A waqf library in the copyists' quarter. Thirty-eight thousand volumes, ten
+                collections, and a vault of manuscripts cut into the rock beneath the courtyard.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="catalogue.html">Enter the fihrist</a>
+                <a class="btn" href="about.html">The house</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__stats" id="statsMount" aria-label="The house in numbers"></div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section__head section__head--split">
+            <div class="stack" style="gap: 0.7rem">
+              <p class="eyebrow">The collections</p>
+              <h2 class="section__title">Ten shelves, arranged the way the Fihrist arranged knowledge</h2>
+            </div>
+            <a class="link-arrow" href="catalogue.html">All 242 records <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="collections" id="collectionsGrid" data-reveal></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div id="featureBook" data-reveal></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="split split--wide-left">
+            <div>
+              <p class="eyebrow">New at the house</p>
+              <h2 class="section__title" style="margin: 0.6rem 0 2rem">Recently acquired</h2>
+              <div class="books-grid" id="newGrid" data-reveal></div>
+              <p style="margin-top: 1.75rem">
+                <a class="link-arrow" href="catalogue.html?sort=acquired">Everything acquired since 2024 <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+            <aside class="keeper cornered" id="keeperNote" data-reveal aria-label="Note from the keeper"></aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section__head section__head--split">
+            <div class="stack" style="gap: 0.7rem">
+              <p class="eyebrow">Reading rooms</p>
+              <h2 class="section__title">Where the light is kept</h2>
+              <p class="section__intro">
+                Six rooms, one hundred and eight seats. The north and east riwāqs are silent; the
+                workshop room is not. Chairs may be moved. Books may not.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center">
+              <span class="status-live" id="openState">—</span>
+              <a class="link-arrow" href="about.html#visit">Visiting <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="split split--wide-left">
+            <div class="stack stack--lg">
+              <div class="rooms-grid" id="roomsList" data-reveal></div>
+              <div>
+                <p class="eyebrow eyebrow--plain" style="margin: 0 0 0.5rem">Hours, this week</p>
+                <div class="hours" id="hoursList"></div>
+              </div>
+            </div>
+            <div class="stack">
+              <div id="planMount" data-reveal></div>
+              <p class="small muted" style="margin: 0">
+                The plan is schematic. Collections A–H open off the courtyard arcade; the
+                children's court has its own entrance on the ground floor, and the vault is reached
+                by stair from the west riwāq.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="split split--wide-right">
+            <div class="stack" style="gap: 0.9rem">
+              <p class="eyebrow">Majālis</p>
+              <h2 class="section__title">Study circles, disputations, workshops</h2>
+              <p class="section__intro">
+                Everything below is open to anyone with a membership, and memberships are free.
+                Numbers are limited by the room, not by the subject.
+              </p>
+              <p>
+                <a class="link-arrow" href="about.html#visit">Ask at the desk <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+            <div class="events" id="eventsList" data-reveal></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="visit">
+        <div class="wrap">
+          <div class="split">
+            <div class="visit-block">
+              <p class="eyebrow">Visit</p>
+              <address>
+                Ḥārat al-Warrāqīn<br />
+                off the Paper Road<br />
+                Madīnat al-ʿIlm
+              </address>
+              <p class="muted small">
+                Twelve minutes on foot from the river gate. There is no parking; there is a
+                bicycle rack by the north entrance.
+              </p>
+            </div>
+            <div class="stack">
+              <ul class="visit-list">
+                <li><span class="k">Membership</span><span>Free, granted at the desk with a name and a signature. Borrowing needs two visits and a reference.</span></li>
+                <li><span class="k">Access</span><span>Step-free entrance on the north side. Lift to floors 1–3. The vault is reached by stair only.</span></li>
+                <li><span class="k">Manuscripts</span><span>Tuesdays, by appointment, with clean hands and no ink in the room.</span></li>
+                <li><span class="k">Copying</span><span>Photography without flash is permitted in the reading rooms. The vault is excluded.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-brand">
+              House of Knowledge
+              <span class="ar" lang="ar" dir="rtl">دار العلم</span>
+            </div>
+            <p class="small" style="margin-top: 1rem; max-width: 34ch">
+              A waqf library in the copyists' quarter of Madīnat al-ʿIlm. Founded 830 CE, in the
+              decade the Bayt al-Ḥikma in Baghdad was at its most productive.
+            </p>
+          </div>
+          <div class="foot-col">
+            <h3>The house</h3>
+            <ul>
+              <li><a href="about.html">History &amp; architecture</a></li>
+              <li><a href="about.html#visit">Visiting</a></li>
+              <li><a href="about.html#rooms">Reading rooms</a></li>
+              <li><a href="translators.html">The Translators' Room</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h3>The catalogue</h3>
+            <ul>
+              <li><a href="catalogue.html">Full fihrist</a></li>
+              <li><a href="my-shelf.html">My shelf</a></li>
+              <li><a href="catalogue.html?collection=makhtutat">Manuscripts</a></li>
+              <li><a href="catalogue.html?status=available">On shelf now</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon">
+          <div>
+            <p class="colophon__text">
+              Copied in the reading room of Dār al-ʿIlm, Madīnat al-ʿIlm, for the reader who comes
+              next. The fihrist is arranged by subject, then by date of copying, and it does not
+              pretend to be complete.
+            </p>
+            <p class="disclaimer">
+              The House of Knowledge is a fictional institution. Ten manuscripts named in the
+              catalogue are real historical works, correctly attributed; every other title, author
+              and copyist is invented. Nothing here should be cited as fact.
+            </p>
+          </div>
+          <div class="colophon__date" data-hijri>—</div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/pages/home.js"></script>
+  </body>
+</html>

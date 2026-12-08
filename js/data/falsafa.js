@@ -1,0 +1,36 @@
+// al-Falsafa wa-l-Dīn — Philosophy & Belief
+export default {
+  id: "falsafa",
+  ar: "الفلسفة والدين",
+  en: "Philosophy & Belief",
+  floor: "Floor 2",
+  zone: "D",
+  room: "The disputation room",
+  note: "Ethics, law, argument and the literature of disagreement.",
+  books: [
+    ["The Ethics of the Guest", "Nabil Hakim", 2004, "Arabic", "contemporary", 268, "available", 2014, "Hospitality as a moral system: obligations, limits, and the stranger who stays.", ["ethics", "hospitality"]],
+    ["On Being Slightly Wrong", "Rima Muhaqqiq", 2017, "Arabic", "contemporary", 212, "available", 2025, "A defence of approximate knowledge in an age of exact instruments.", ["knowledge", "doubt"]],
+    ["The Book of Questions Without Answers", "Fawzi Munajjid", 1934, "Arabic", "modern", 186, "reference", 1995, "Ninety questions posed by a teacher to his students, none of them resolved, all of them graded.", ["teaching", "questions"]],
+    ["Reason and Its Rivals", "Hala Mutakallim", 2011, "English", "contemporary", 324, "available", 2021, "The discipline of argument in a tradition that distrusted argument.", ["reason", "tradition"]],
+    ["A Small Defence of Doubt", "Samir Shakir", 1999, "Arabic", "contemporary", 198, "available", 2010, "Certainty as a political commodity, and why the doubters were usually right.", ["doubt", "politics"]],
+    ["The Grammar of Law", "Adnan Faqih", 1986, "Arabic", "contemporary", 310, "on-loan", 2003, "How a sentence in a legal text becomes a rule, and what gets lost in the parsing.", ["law", "language"]],
+    ["The Patient Argument", "Layla Sabir", 2013, "Arabic", "contemporary", 244, "available", 2023, "On changing one's mind slowly: a study of conversion narratives.", ["conversion", "time"]],
+    ["Things Seen and Unseen", "Yara Ghayb", 2008, "Arabic", "contemporary", 276, "available", 2018, "The visible world as evidence, and the limits of evidence.", ["evidence", "perception"]],
+    ["The Virtue of Inconvenience", "Tareq Zahid", 2016, "English", "contemporary", 232, "available", 2024, "Why the good life requires friction, argued against the engineers of ease.", ["ethics", "technology"]],
+    ["A History of Conscience", "Nour Wijdan", 2002, "Arabic", "contemporary", 342, "reference", 2012, "The inward voice as a historical object: who was allowed to have one.", ["conscience", "history"]],
+    ["The Unfinished Commentaries", "Kamal Sharh", 1969, "Arabic", "contemporary", 298, "on-loan", 1991, "Commentaries on a text whose original is lost, and the tradition of commenting on the commentaries.", ["tradition", "texts"]],
+    ["On Hospitality to Ideas", "Farah Munazara", 2019, "Arabic", "contemporary", 218, "available", 2026, "How to host an argument without letting it move in permanently.", ["argument", "hospitality"]],
+    ["The Problem of the Neighbour", "Elias Jar", 1995, "English", "contemporary", 264, "available", 2008, "Ethics begins at the property line: a study of proximity as obligation.", ["neighbours", "ethics"]],
+    ["Silence as Method", "Muna Samit", 2012, "Arabic", "contemporary", 176, "available", 2022, "What can be learned by refusing to speak, in four traditions.", ["silence", "method"]],
+    ["The Authority of the Dead", "Hisham Turath", 2001, "Arabic", "contemporary", 330, "available", 2011, "How inherited texts govern living decisions, and the cost of revision.", ["inheritance", "authority"]],
+    ["A Theory of Just Enough", "Salwa Qanaa", 2018, "Arabic", "contemporary", 206, "available", 2025, "Sufficiency as an ethical standard, tested against three households.", ["sufficiency", "ethics"]],
+    ["The Art of the Objection", "Ziad Mutarid", 2007, "Arabic", "contemporary", 240, "on-loan", 2017, "Disagreement as a craft: rules, courtesies, and the moment to stop.", ["disagreement", "craft"]],
+    ["Light, Considered", "Rania Nur", 2014, "English", "contemporary", 284, "available", 2024, "Metaphors of illumination, and the trouble they cause when taken literally.", ["metaphor", "light"]],
+    ["The Duty to Prove", "Fadi Burhan", 1993, "Arabic", "contemporary", 256, "available", 2007, "Who must prove what, in courts, in science, and in ordinary arguments.", ["proof", "law"]],
+    ["Notes Toward a Theology of Rain", "Amal Matar", 2020, "Arabic", "contemporary", 192, "available", 2026, "Petitionary prayer and meteorology, observed in one farming town.", ["prayer", "weather"]],
+    ["Why Order Comforts", "Omar Nizam", 2010, "English", "contemporary", 308, "on-loan", 2020, "Why people prefer a cruel order to a kind chaos.", ["order", "psychology"]],
+    ["On the Uses of Anger", "Rabab Ghadab", 2022, "Arabic", "contemporary", 224, "available", 2026, "Anger as information, not defect: a practical ethics.", ["anger", "ethics"]],
+    ["The Long Argument", "Bassam Jadal", 1905, "Arabic", "modern", 352, "reference", 2000, "One dispute, followed across four centuries of letters.", ["dispute", "letters"]],
+    ["What We Owe the Future Reader", "Sami Mustaqbal", 2023, "English", "contemporary", 216, "available", 2026, "Archives, promises, and the ethics of leaving things behind.", ["archives", "future"]]
+  ]
+};

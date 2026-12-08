@@ -1,0 +1,36 @@
+// al-Akhbār — Society & Current Affairs
+export default {
+  id: "akhbar",
+  ar: "الأخبار",
+  en: "Society & Current Affairs",
+  floor: "Floor 2",
+  zone: "G",
+  room: "Periodicals room",
+  note: "Contemporary reporting and research on work, water, housing, migration and platforms.",
+  books: [
+    ["The Rentier City", "Fadi Riy", 2018, "English", "contemporary", 312, "available", 2025, "What happens to a city when revenue arrives without work.", ["cities", "economy"]],
+    ["After the Remittance", "Huda Hawala", 2021, "Arabic", "contemporary", 276, "available", 2026, "Households that lived on money sent home, and the year it stopped.", ["migration", "money"]],
+    ["The Water Queue", "Kamal Saff", 2019, "Arabic", "contemporary", 244, "available", 2024, "An ethnography of waiting, told through one neighbourhood's tanks.", ["water", "waiting"]],
+    ["Platforms and Precarity", "Rima Suq", 2020, "English", "contemporary", 298, "on-loan", 2025, "Delivery work, ratings and the new servitude.", ["labour", "platforms"]],
+    ["The Census and the Citizen", "Nabil Ihsaa", 2017, "Arabic", "contemporary", 268, "available", 2023, "Who is counted, who is estimated, and who is argued about.", ["statistics", "citizenship"]],
+    ["A Generation of Degrees", "Layla Shihada", 2022, "Arabic", "contemporary", 286, "available", 2026, "University expansion and the jobs that did not follow.", ["education", "work"]],
+    ["The Border Economy", "Tareq Hudud", 2016, "English", "contemporary", 324, "available", 2024, "Smuggling as infrastructure: what moves when official trade stops.", ["borders", "trade"]],
+    ["Heat, Labour, Law", "Muna Harara", 2023, "English", "contemporary", 254, "available", 2026, "Working outdoors in a warming climate, and the rules that lag behind.", ["climate", "labour"]],
+    ["The Mosque and the Municipal", "Hasan Jamaa", 2015, "Arabic", "contemporary", 232, "available", 2022, "Religious associations delivering services the state withdrew from.", ["religion", "services"]],
+    ["Social Media and the Street", "Yara Fada", 2021, "Arabic", "contemporary", 270, "available", 2026, "Organising without organisations, and what comes after the hashtag.", ["media", "protest"]],
+    ["The Housing Question, Unfinished", "Firas Maskan", 2019, "Arabic", "contemporary", 308, "on-loan", 2024, "Land, credit and the price of a roof in six cities.", ["housing", "credit"]],
+    ["Migration and the Village", "Nour Hijra", 2020, "Arabic", "contemporary", 262, "available", 2025, "What remains when the young leave: farms, schools, and empty houses.", ["migration", "villages"]],
+    ["The Cost of Care", "Salwa Riaya", 2022, "English", "contemporary", 288, "available", 2026, "Who does the unpaid work, and what it would cost to pay them.", ["care", "labour"]],
+    ["Teachers in the Grey Market", "Bassam Dars", 2018, "Arabic", "contemporary", 246, "available", 2023, "Private tutoring as a parallel education system.", ["education", "informality"]],
+    ["The New Guilds", "Ziad Niqaba", 2023, "Arabic", "contemporary", 226, "available", 2026, "Freelancers organising in trades that never had unions.", ["labour", "organising"]],
+    ["Desert Solar", "Omar Shams", 2024, "English", "contemporary", 300, "available", 2026, "Large-scale energy projects and the land they occupy.", ["energy", "land"]],
+    ["The Press Between Two Censors", "Hala Sahafa", 2014, "Arabic", "contemporary", 316, "reference", 2022, "Journalism under competing pressures, from two newsrooms.", ["press", "censorship"]],
+    ["Municipal Debt", "Sami Baladiya", 2019, "Arabic", "contemporary", 282, "available", 2026, "Cities borrowing against their own future tax base.", ["debt", "cities"]],
+    ["The Second Economy", "Rania Zill", 2021, "Arabic", "contemporary", 258, "available", 2025, "Informal work measured, finally, by the people doing it.", ["informality", "work"]],
+    ["Youth and the Long Present", "Fadi Shabab", 2025, "Arabic", "contemporary", 234, "available", 2026, "A generation planning in months while being asked for decades.", ["youth", "time"]],
+    ["Language Policy in the Schoolyard", "Mirna Lisan", 2017, "English", "contemporary", 250, "on-loan", 2024, "Which language children choose when the bell rings.", ["language", "schools"]],
+    ["The Charity Industry", "Nabil Khayr", 2020, "Arabic", "contemporary", 274, "available", 2026, "Aid, overheads and the professionalisation of generosity.", ["aid", "institutions"]],
+    ["Water, Priced", "Layla Thaman", 2024, "Arabic", "contemporary", 242, "available", 2026, "Subsidy, meters and the politics of a utility bill.", ["water", "pricing"]],
+    ["The Neighbourhood Committee", "Hassan Lajna", 2016, "Arabic", "contemporary", 228, "available", 2022, "Small governance: who fixes the streetlight, and why.", ["governance", "neighbourhood"]]
+  ]
+};

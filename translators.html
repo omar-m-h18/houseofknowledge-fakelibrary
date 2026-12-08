@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Translators' Room — House of Knowledge</title>
+    <meta
+      name="description"
+      content="The Translators' Room: how Greek, Persian, Syriac and Sanskrit works were carried into Arabic between roughly 750 and 1000 CE."
+    />
+    <meta name="theme-color" content="#f3ecdf" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23f3ecdf'/%3E%3Cpath d='M20 4 36 20 20 36 4 20Z' fill='none' stroke='%231e3a6b' stroke-width='2'/%3E%3Crect x='11' y='11' width='18' height='18' fill='none' stroke='%23a9853f' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%231e3a6b'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- the iwan arch, referenced by CSS clip-path -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+      <defs>
+        <clipPath id="iwanArch" clipPathUnits="objectBoundingBox">
+          <path d="M0,1 L0,0.46 C0.02,0.2 0.22,0.03 0.5,0.02 C0.78,0.03 0.98,0.2 1,0.46 L1,1 Z" />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <header class="site-head">
+      <div class="wrap site-head__inner">
+        <a class="brand" href="index.html" aria-label="House of Knowledge, home">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <path d="M20 4 36 20 20 36 4 20Z" fill="none" stroke="#1e3a6b" stroke-width="1.3" />
+            <rect x="11" y="11" width="18" height="18" fill="none" stroke="#a9853f" stroke-width="1.3" />
+            <circle cx="20" cy="20" r="3.6" fill="#1e3a6b" />
+          </svg>
+          <span>
+            <span class="brand__name">House of Knowledge</span>
+            <span class="brand__ar" lang="ar" dir="rtl">دار العلم</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="catalogue.html">Fihrist</a>
+          <a href="translators.html">Translators</a>
+          <a href="about.html">The house</a>
+          <a href="my-shelf.html">My shelf</a>
+          <button class="nav__search" type="button" data-search-open>
+            Search <span class="kbd">⌘K</span>
+          </button>
+        </nav>
+        <button
+          class="nav__toggle"
+          type="button"
+          data-drawer-toggle
+          aria-expanded="false"
+          aria-controls="drawer"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="drawer" id="drawer" data-drawer data-open="false" role="dialog" aria-modal="true" aria-label="Menu">
+      <button class="drawer__close" type="button" data-drawer-close>Close</button>
+      <a href="index.html">Home <span class="ar">الرئيسية</span></a>
+      <a href="catalogue.html">Fihrist <span class="ar">الفهرست</span></a>
+      <a href="translators.html">Translators <span class="ar">المترجمون</span></a>
+      <a href="about.html">The house <span class="ar">الدار</span></a>
+      <a href="my-shelf.html">My shelf <span class="ar">رفّي</span></a>
+      <button class="drawer__search" type="button" data-search-open>Search the fihrist</button>
+    </div>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__inner">
+            <h1>The Translators' Room</h1>
+            <p class="page-head__ar" lang="ar" dir="rtl">بيت الترجمة</p>
+            <p class="page-head__lede">
+              Between roughly 750 and 1000 CE, Greek, Persian, Syriac and Sanskrit works were
+              carried into Arabic. This room is arranged around that movement and the hands that
+              made it.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--flush">
+        <div class="wrap">
+          <p class="eyebrow">Routes</p>
+          <h2 class="section__title">Four languages, one room</h2>
+          <p class="section__intro">
+            The room is laid out as a set of routes, not a shelf order. Each language brought its
+            own vocabulary, its own problems and its own company of translators.
+          </p>
+          <div class="translator-map" id="sourcesMount"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <p class="eyebrow">Chronology</p>
+          <h2 class="section__title">The work of translation</h2>
+          <p class="section__intro">
+            A century and a half of patient work: a text found, a copy corrected, a term settled,
+            a commentary written on the margin of a translation.
+          </p>
+          <div class="timeline" id="tlMount"></div>
+          <blockquote class="arabic-quote" lang="ar" dir="rtl">
+            لَوْلَا التَّرْجَمَةُ لَمَا عَبَرَ العِلْمُ نَهْرًا
+            <footer class="small muted">Without translation, knowledge would never have crossed a river.</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <p class="eyebrow">In the fihrist</p>
+          <h2 class="section__title">Works about translation</h2>
+          <p class="section__intro">
+            Records held here that treat the craft itself — the theory, the practice and the
+            arguments that followed the translated texts into Arabic.
+          </p>
+          <div class="books-grid" id="translationBooks"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-brand">
+              House of Knowledge
+              <span class="ar" lang="ar" dir="rtl">دار العلم</span>
+            </div>
+            <p class="small" style="margin-top: 1rem; max-width: 34ch">
+              A waqf library in the copyists' quarter of Madīnat al-ʿIlm. Founded 830 CE, in the
+              decade the Bayt al-Ḥikma in Baghdad was at its most productive.
+            </p>
+          </div>
+          <div class="foot-col">
+            <h3>The house</h3>
+            <ul>
+              <li><a href="about.html">History &amp; architecture</a></li>
+              <li><a href="about.html#visit">Visiting</a></li>
+              <li><a href="about.html#rooms">Reading rooms</a></li>
+              <li><a href="translators.html">The Translators' Room</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h3>The catalogue</h3>
+            <ul>
+              <li><a href="catalogue.html">Full fihrist</a></li>
+              <li><a href="my-shelf.html">My shelf</a></li>
+              <li><a href="catalogue.html?collection=makhtutat">Manuscripts</a></li>
+              <li><a href="catalogue.html?status=available">On shelf now</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="colophon">
+          <div>
+            <p class="colophon__text">
+              Copied in the reading room of Dār al-ʿIlm, Madīnat al-ʿIlm, for the reader who comes
+              next. The fihrist is arranged by subject, then by date of copying, and it does not
+              pretend to be complete.
+            </p>
+            <p class="disclaimer">
+              The House of Knowledge is a fictional institution. Ten manuscripts named in the
+              catalogue are real historical works, correctly attributed; every other title, author
+              and copyist is invented. Nothing here should be cited as fact.
+            </p>
+          </div>
+          <div class="colophon__date" data-hijri>—</div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/pages/translators.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "house-of-knowledge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A fictional waqf library: static catalogue site with no dependencies and no build step.",
+  "scripts": {
+    "serve": "python3 -m http.server 4321 --bind 127.0.0.1",
+    "validate": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "puppeteer": "^26.0.0"
+  }
+}
